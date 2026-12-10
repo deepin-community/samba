@@ -9,6 +9,10 @@ samba (2:4.22.8+dfsg-0+deb13u2deepin12) unstable; urgency=medium
     team/samba/commit/e99c95376667a3f200e9d5a74d642c5af6291e7b,https://g
     ithub.com/samba-
     team/samba/commit/c56e88f75ad8e9fad05a18383f4a95a622b60100
+  * fix(cve): CVE-2026-120378 (unknown) - CVE-2026-120378: s3:winbindd:
+    validate sid_index before indexing lsa_RefDomainList   Upstream:
+    https://github.com/samba-
+    team/samba/commit/bd52459b858765bed8e9f54be816896fca812902
 
  -- deepin-ci-robot <packages@deepin.org>  Tue, 01 Dec 2026 20:12:00 +0800
 
