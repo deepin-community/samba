@@ -3,6 +3,12 @@ samba (2:4.22.8+dfsg-0+deb13u2deepin12) unstable; urgency=medium
   * fix(cve): CVE-2026-120377 (unknown) - s3:passdb: Escape username
     before passing it to filter   Upstream: https://github.com/samba-
     team/samba/commit/5d4c6c94ecdd01262f1c5539f0c5084c9d88e7df
+  * fix(cve): CVE-2026-120972 (unknown) - CVE-2026-120972: s3:smbd:
+    don't allow the primary sid to change during an SMB2/SMB1 reauth
+    Upstream: https://github.com/samba-
+    team/samba/commit/e99c95376667a3f200e9d5a74d642c5af6291e7b,https://g
+    ithub.com/samba-
+    team/samba/commit/c56e88f75ad8e9fad05a18383f4a95a622b60100
 
  -- deepin-ci-robot <packages@deepin.org>  Tue, 01 Dec 2026 20:12:00 +0800
 
