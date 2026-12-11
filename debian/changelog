@@ -13,6 +13,18 @@ samba (2:4.22.8+dfsg-0+deb13u2deepin12) unstable; urgency=medium
     validate sid_index before indexing lsa_RefDomainList   Upstream:
     https://github.com/samba-
     team/samba/commit/bd52459b858765bed8e9f54be816896fca812902
+  * fix(cve): CVE-2026-110538 (unknown) - CVE-2026-110538: s4:dsdb:
+    Disallow unauthorized modification of special DNs   Upstream:
+    https://github.com/samba-
+    team/samba/commit/08404ce68f3a9d2823d55b28dbdcc54cd42a0d59,https://g
+    ithub.com/samba-
+    team/samba/commit/44c3b9583f5b31782e2cdaf1a76630524ea586ce,https://g
+    ithub.com/samba-
+    team/samba/commit/48e44943336b5e4a420b2777f7a20acb6fe28247,https://g
+    ithub.com/samba-
+    team/samba/commit/853c2ba8d0e1d95ae083c2be4bd9487a05b2af0c,https://g
+    ithub.com/samba-
+    team/samba/commit/bab606d851512e670ef32983880ee76abe7e5377
 
  -- deepin-ci-robot <packages@deepin.org>  Tue, 01 Dec 2026 20:12:00 +0800
 
