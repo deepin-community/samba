@@ -25,6 +25,36 @@ samba (2:4.22.8+dfsg-0+deb13u2deepin12) unstable; urgency=medium
     team/samba/commit/853c2ba8d0e1d95ae083c2be4bd9487a05b2af0c,https://g
     ithub.com/samba-
     team/samba/commit/bab606d851512e670ef32983880ee76abe7e5377
+  * fix(cve): CVE-2026-126983 (unknown) - CVE-2026-126983: libcli/smb:
+    only use MID=0 for SMB2 Cancel with ASYNC_ID for legacy signing
+    algorithms   Upstream: https://github.com/samba-
+    team/samba/commit/d0c1e63d1f7a9624bbdb9aef926924d40af1feff,https://g
+    ithub.com/samba-
+    team/samba/commit/237aabe72bc4b3f3a76c4e813da40fa6228323ab,https://g
+    ithub.com/samba-
+    team/samba/commit/49f9358d2a15702e52c0fd0d800e750bc840a213,https://g
+    ithub.com/samba-
+    team/samba/commit/7f4722e034b3ca3a98e52cb2c64772717b956276,https://g
+    ithub.com/samba-
+    team/samba/commit/b22e41f148e994aa26463f054304e029caa7b97d,https://g
+    ithub.com/samba-
+    team/samba/commit/9bc4b6e02d11a428b98c38bf1ab4102516abe431,https://g
+    ithub.com/samba-
+    team/samba/commit/7d3050c21373f5c68a460932b32dca18b0902750,https://g
+    ithub.com/samba-
+    team/samba/commit/bd801cc53263e5516e3d6c28b48c20d23abbd0bd,https://g
+    ithub.com/samba-
+    team/samba/commit/d4d51cb03f8533a6d56e4cee82f462bcf3dacb39,https://g
+    ithub.com/samba-
+    team/samba/commit/500edf32d4613b26ef7f798b851c2d36d511d638,https://g
+    ithub.com/samba-
+    team/samba/commit/6898f7bbea2e371a5239e33a25895df25fe21e0f,https://g
+    ithub.com/samba-
+    team/samba/commit/f3d87e3f7beaf0aca4bd66cd3593428098d13b68,https://g
+    ithub.com/samba-
+    team/samba/commit/644df8dd718e61abc244f36b9e9a8f72a79cdaa0,https://g
+    ithub.com/samba-
+    team/samba/commit/cc057c420e68cff1e5a4b6280e2c270127190db4
 
  -- deepin-ci-robot <packages@deepin.org>  Tue, 01 Dec 2026 20:12:00 +0800
 
