@@ -55,6 +55,10 @@ samba (2:4.22.8+dfsg-0+deb13u2deepin12) unstable; urgency=medium
     team/samba/commit/644df8dd718e61abc244f36b9e9a8f72a79cdaa0,https://g
     ithub.com/samba-
     team/samba/commit/cc057c420e68cff1e5a4b6280e2c270127190db4
+  * fix(cve): CVE-2026-125635 (medium) - CVE-2026-125635: ldb: Don't let
+    the bitwise matching rules match inaccessible attributes   Upstream:
+    https://github.com/samba-
+    team/samba/commit/8def60abd4e56b00dbbab4b414727c853ebb2164
 
  -- deepin-ci-robot <packages@deepin.org>  Tue, 01 Dec 2026 20:12:00 +0800
 
