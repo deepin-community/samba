@@ -64,6 +64,9 @@ samba (2:4.22.8+dfsg-0+deb13u2deepin12) unstable; urgency=medium
     https://github.com/samba-
     team/samba/commit/2f2e0d940a022fb0283eb374679638b88c6d1bf6
 
+  * fix(cve): CVE-2026-151236 (unknown) - talloc: Take a size_t count in
+    the array functions   Upstream: https://github.com/samba-
+    team/samba/commit/f4beb74d4a41d03a9c3782d1c6a5fdc224915a87
  -- deepin-ci-robot <packages@deepin.org>  Tue, 01 Dec 2026 20:12:00 +0800
 
 samba (2:4.22.8+dfsg-0+deb13u2deepin11) unstable; urgency=medium
