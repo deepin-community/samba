@@ -11,6 +11,9 @@ samba (2:4.22.8+dfsg-0+deb13u2deepin11) unstable; urgency=medium
     transited path pointer underflow   Upstream:
     https://github.com/samba-
     team/samba/commit/305c17d706ace229e2d965cadaf69e2c1eded017
+  * fix(cve): CVE-2026-135115 (unknown) - auth:gensec: Add
+    gensec_ncalrpc_peer_address()   Upstream: https://github.com/samba-
+    team/samba/commit/2d5d6b2849b5b1c81ab5962a055eec21e281ba5b
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 25 Nov 2026 09:02:55 +0800
 
