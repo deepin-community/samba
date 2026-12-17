@@ -7,6 +7,10 @@ samba (2:4.22.8+dfsg-0+deb13u2deepin11) unstable; urgency=medium
     duplicate base DN matches at the end of the search   Upstream:
     https://github.com/samba-
     team/samba/commit/cd37ee24c688b46b7ec696977791d9b79f0593e2
+  * fix(cve): CVE-2026-142147 (unknown) - CVE-2026-142147: krb5: avoid
+    transited path pointer underflow   Upstream:
+    https://github.com/samba-
+    team/samba/commit/305c17d706ace229e2d965cadaf69e2c1eded017
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 25 Nov 2026 09:02:55 +0800
 
