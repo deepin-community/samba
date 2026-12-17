@@ -73,6 +73,10 @@ samba (2:4.22.8+dfsg-0+deb13u2deepin12) unstable; urgency=medium
   * fix(cve): CVE-2026-120375 (unknown) - Support setting a max_pdu_size
     in tstream   Upstream: https://github.com/samba-
     team/samba/commit/8294158d562b8c7a5c320735887bcf2a6c362814
+  * fix(cve): CVE-2026-125636 (unknown) - dsdb: Do not canonicalise
+    hexadecimal to decimal integers   Upstream:
+    https://github.com/samba-
+    team/samba/commit/2bad54500eca803df4adfd668bfe90eb7388b8dc
  -- deepin-ci-robot <packages@deepin.org>  Tue, 01 Dec 2026 20:12:00 +0800
 
 samba (2:4.22.8+dfsg-0+deb13u2deepin11) unstable; urgency=medium
