@@ -3,6 +3,9 @@ samba (2:4.22.8+dfsg-0+deb13u2deepin11) unstable; urgency=medium
   * fix(cve): CVE-2026-15779 (medium) - pam_winbind: only chown the home
     directory if it was created   Upstream: https://github.com/samba-
     team/samba/commit/79caa6ef08b9b333e17bb0762e95e18e250db463
+  * fix(cve): CVE-2026-151236 (unknown) - talloc: Take a size_t count in
+    the array functions   Upstream: https://github.com/samba-
+    team/samba/commit/f4beb74d4a41d03a9c3782d1c6a5fdc224915a87
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 25 Nov 2026 09:02:55 +0800
 
