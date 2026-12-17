@@ -22,6 +22,10 @@
    along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 
+#if defined(__mips__) || defined(__mips64__) || defined(__sw_64__)
+#define _FILE_OFFSET_BITS 64
+#endif
+
 #include "includes.h"
 #include "libsmb/libsmb.h"
 #include "libsmbclient.h"
@@ -352,6 +356,48 @@ SMBC_statvfs_ctx(SMBCCTX *context,
 }
 
 
+static int
+get_fname_path(TALLOC_CTX *frame,
+	       SMBCCTX *context,
+	       const char *fname,
+	       char **pp_path)
+{
+	char *server = NULL;
+	char *share = NULL;
+	char *user = NULL;
+	char *password = NULL;
+	char *workgroup = NULL;
+	uint16_t port = 0;
+
+	if (!context || !context->internal->initialized) {
+		errno = EINVAL;
+		return -1;
+	}
+
+	if (!fname) {
+		errno = EINVAL;
+		return -1;
+	}
+
+	if (SMBC_parse_path(frame,
+			context,
+			fname,
+			&workgroup,
+			&server,
+			&port,
+			&share,
+			pp_path,
+			&user,
+			&password,
+			NULL)) {
+		errno = EINVAL;
+		return -1;
+	}
+
+	return 0;
+}
+
+
 /*
  * Routine to obtain file system information given an fd
  */
@@ -366,6 +412,19 @@ SMBC_fstatvfs_ctx(SMBCCTX *context,
 	struct cli_state *cli = file->srv->cli;
 	struct smbXcli_tcon *tcon;
 	TALLOC_CTX *frame = talloc_stackframe();
+	char *path = NULL, *dir_end;
+
+	get_fname_path(frame, context, file->fname, &path);
+	if (!path)
+		path = talloc_strdup(frame, "");
+	else if (file->file) {
+		/* Get the directory path of the file */
+		dir_end = strrchr_m(path, '\\');
+		if (dir_end)
+			*dir_end = '\0';
+		else
+			path = talloc_strdup(frame, "");
+	}
 
 	if (smbXcli_conn_protocol(cli->conn) >= PROTOCOL_SMB2_02) {
 		tcon = cli->smb2.tcon;
@@ -396,6 +455,7 @@ SMBC_fstatvfs_ctx(SMBCCTX *context,
 
                 /* Nope. If size data is available... */
 		status = cli_get_fs_full_size_info(cli,
+						   path,
 						   &total_allocation_units,
 						   &caller_allocation_units,
 						   &actual_allocation_units,

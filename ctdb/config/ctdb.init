@@ -77,6 +77,7 @@ start()
 	    return $RETVAL
 	    ;;
 	debian)
+	    mkdir -p -m0755 ${pidfile%/*}
 	    eval start-stop-daemon --start --quiet --background --exec "$ctdbd"
 	    ;;
     esac

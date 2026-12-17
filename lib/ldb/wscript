@@ -137,7 +137,7 @@ def build(bld):
 
     bld.SAMBA_LIBRARY('ldb',
                       COMMON_SRC + ' ' + LDB_MAP_SRC,
-                      deps='tevent LIBLDB_MAIN replace',
+                      deps='tevent LIBLDB_MAIN', # replace',
                       includes='include',
                       public_headers=ldb_headers,
                       public_headers_install=True,

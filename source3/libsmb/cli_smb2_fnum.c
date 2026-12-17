@@ -2656,6 +2656,7 @@ NTSTATUS cli_smb2_dskattr(struct cli_state *cli, const char *path,
 ***************************************************************/
 
 NTSTATUS cli_smb2_get_fs_full_size_info(struct cli_state *cli,
+				const char *dir_path,
 				uint64_t *total_allocation_units,
 				uint64_t *caller_allocation_units,
 				uint64_t *actual_allocation_units,
@@ -2677,7 +2678,7 @@ NTSTATUS cli_smb2_get_fs_full_size_info(struct cli_state *cli,
 
 	/* First open the top level directory. */
 	status =
-	    cli_smb2_create_fnum(cli, "",
+	    cli_smb2_create_fnum(cli, dir_path,
 				 (struct cli_smb2_create_flags){0},
 				 SMB2_IMPERSONATION_IMPERSONATION,
 				 FILE_READ_ATTRIBUTES,     /* desired_access */

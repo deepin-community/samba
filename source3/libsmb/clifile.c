@@ -5470,6 +5470,7 @@ NTSTATUS cli_disk_size(struct cli_state *cli, const char *path, uint64_t *bsize,
 	 */
 
 	status = cli_get_fs_full_size_info(cli,
+			"",
 			total,
 			avail,
 			NULL,

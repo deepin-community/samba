@@ -860,7 +860,7 @@ void loadparm_s3_init_globals(struct loadparm_context *lp_ctx,
 	lpcfg_string_set(Globals.ctx, &Globals.usershare_path, s);
 	TALLOC_FREE(s);
 	lpcfg_string_set(Globals.ctx, &Globals.usershare_template_share, "");
-	Globals.usershare_max_shares = 0;
+	Globals.usershare_max_shares = 100;
 	/* By default disallow sharing of directories not owned by the sharer. */
 	Globals.usershare_owner_only = true;
 	/* By default disallow guest access to usershares. */
@@ -4437,6 +4437,10 @@ const char *volume_label(TALLOC_CTX *ctx, int snum)
 
 	if (!*label) {
 		label = lp_servicename(ctx, lp_sub, snum);
+	}
+
+	if (!label) {
+		return "";
 	}
 
 	/*

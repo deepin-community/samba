@@ -558,7 +558,7 @@ static int have_syscall(void)
 
 int main(void)
 {
-        if (getuid() != 0) {
+        if (1 || getuid() != 0) {
 #if (defined(AIX) && defined(USE_SETREUID))
 		/* setreuid is badly broken on AIX 4.1, we avoid it completely */
                 fprintf(stderr,"avoiding possibly broken setreuid\n");

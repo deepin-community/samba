@@ -724,6 +724,7 @@ NTSTATUS cli_get_fs_volume_info(struct cli_state *cli,
 				TALLOC_CTX *mem_ctx, char **volume_name,
 				uint32_t *pserial_number, time_t *pdate);
 NTSTATUS cli_get_fs_full_size_info(struct cli_state *cli,
+				   const char *dir_path,
 				   uint64_t *total_allocation_units,
 				   uint64_t *caller_allocation_units,
 				   uint64_t *actual_allocation_units,

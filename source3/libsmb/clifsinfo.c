@@ -427,6 +427,7 @@ NTSTATUS cli_get_fs_volume_info(struct cli_state *cli,
 }
 
 NTSTATUS cli_get_fs_full_size_info(struct cli_state *cli,
+				   const char *dir_path,
 				   uint64_t *total_allocation_units,
 				   uint64_t *caller_allocation_units,
 				   uint64_t *actual_allocation_units,
@@ -441,6 +442,7 @@ NTSTATUS cli_get_fs_full_size_info(struct cli_state *cli,
 
 	if (smbXcli_conn_protocol(cli->conn) >= PROTOCOL_SMB2_02) {
 		return cli_smb2_get_fs_full_size_info(cli,
+						dir_path,
 						total_allocation_units,
 						caller_allocation_units,
 						actual_allocation_units,

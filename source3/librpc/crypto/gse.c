@@ -621,7 +621,7 @@ init_sec_context_done:
 			DBG_ERR("gss_init_sec_context failed with [%s](%u)\n",
 				gse_errstr(talloc_tos(), gss_maj, gss_min),
 				gss_min);
-			status = NT_STATUS_LOGON_FAILURE;
+			status = NT_STATUS_INVALID_PARAMETER;
 			goto done;
 		}
 		break;

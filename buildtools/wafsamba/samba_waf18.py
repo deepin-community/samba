@@ -315,9 +315,9 @@ def apply_uselib_local(self):
     seen = set()
     seen_uselib = set()
     tmp = Utils.deque(names) # consume a copy of the list of names
-    if tmp:
-        if Logs.verbose:
-            Logs.warn('compat: "uselib_local" is deprecated, replace by "use"')
+    #if tmp:
+    #    if Logs.verbose:
+    #        Logs.warn('compat: "uselib_local" is deprecated, replace by "use"')
     while tmp:
         lib_name = tmp.popleft()
         # visit dependencies only once

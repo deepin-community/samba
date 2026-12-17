@@ -81,6 +81,8 @@ extern "C" {
 #include <time.h>
 #include <utime.h>
 
+typedef int smbc_off_t_should_be_at_least_64bits_use_LFS_CFLAGS[sizeof(off_t)-7];
+
 #define SMBC_BASE_FD        10000 /* smallest file descriptor returned */
 
 #define SMBC_WORKGROUP      1
@@ -3265,6 +3267,67 @@ struct _SMBCCTX
 	 */
 	struct SMBC_internal_data * internal;
 };
+
+
+/**@ingroup misc
+ * Negotiate the SMB protocol dialect with the specified server.
+ *
+ * @param host      Hostname to connect.
+ *
+ * @param port      Port to connect.
+ *
+ * @param timeout_msec
+ *                  Timeout for negotiated protocol operation.
+ *
+ * @param min_protocol
+ *                  Client min protocol.
+ *
+ * @param max_protocol
+ *                  Client max protocol.
+ *
+ * @return          The negotiated protocol, NULL on error with errno set.
+ */
+#ifdef __cplusplus
+extern "C" {
+#endif
+const char *
+smbc_negprot(const char *host,
+             uint16_t port,
+             uint32_t timeout_msec,
+             const char *min_protocol,
+             const char *max_protocol);
+#ifdef __cplusplus
+}
+#endif
+
+/**@ingroup misc
+ * Resolve the hostname and use the specified port for connection testing.
+ *
+ * @param host      Hostname to resolve.
+ *
+ * @param port      Port to connect.
+ *
+ * @param timeout_msec
+ *                  Timeout for connection testing.
+ *
+ * @param buf       Pointer to buffer to save IP address.
+ *
+ * @param bufsize   Size of buf in bytes
+ *
+ * @return          0 on success, < 0 on error with errno set.
+ */
+#ifdef __cplusplus
+extern "C" {
+#endif
+int
+smbc_resolve_host(const char *host,
+                  uint16_t port,
+                  uint32_t timeout_msec,
+                  void *buf,
+                  size_t bufsize);
+#ifdef __cplusplus
+}
+#endif
 
 
 #endif /* SMBCLIENT_H_INCLUDED */

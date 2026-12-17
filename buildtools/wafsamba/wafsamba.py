@@ -316,7 +316,7 @@ def SAMBA_LIBRARY(bld, libname, source,
     else:
         assert (private_library is True and realname is None)
         bundled_name = PRIVATE_NAME(bld, libname.replace('_', '-'))
-        vnum = None
+        vnum = '0'
 
     ldflags = TO_LIST(ldflags)
     if bld.env['ENABLE_RELRO'] is True:

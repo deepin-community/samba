@@ -78,7 +78,7 @@ def configure(conf):
         conf.env.replace_add_global_pthread = True
     conf.RECURSE('lib/replace')
 
-    conf.env.standalone_tdb = conf.IN_LAUNCH_DIR()
+    conf.env.standalone_tdb = conf.IN_LAUNCH_DIR() or True
     conf.env.building_tdb = True
 
     if not conf.env.standalone_tdb:
@@ -122,7 +122,7 @@ def build(bld):
 
     if not bld.CONFIG_SET('USING_SYSTEM_TDB'):
 
-        tdb_deps = 'replace'
+        tdb_deps = '' # 'replace'
 
         if bld.CONFIG_SET('USE_TDB_MUTEX_LOCKING'):
             tdb_deps += ' pthread'

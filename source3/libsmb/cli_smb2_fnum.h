@@ -190,6 +190,7 @@ NTSTATUS cli_smb2_dskattr(struct cli_state *cli,
 			uint64_t *avail);
 NTSTATUS cli_smb2_get_fs_attr_info(struct cli_state *cli, uint32_t *fs_attr);
 NTSTATUS cli_smb2_get_fs_full_size_info(struct cli_state *cli,
+			const char *dir_path,
 			uint64_t *total_allocation_units,
 			uint64_t *caller_allocation_units,
 			uint64_t *actual_allocation_units,

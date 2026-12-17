@@ -694,3 +694,52 @@ failure:
 	DBG_ERR("Unable to create ldb attributes JSON audit message\n");
 	return attributes;
 }
+
+/*
+ * @brief Generate a human readable string for an ldb operation.
+ *
+ * Generate a human-readable audit log entry for an ldb operation.
+ *
+ * @param mem_ctx The memory context to allocate the result on.
+ * @param module The ldb module.
+ * @param request The ldb request.
+ * @param reply The ldb reply.
+ *
+ * @return A human-readable string describing the operation.
+ */
+char *dsdb_audit_operation_human_readable(
+	TALLOC_CTX *mem_ctx,
+	struct ldb_module *module,
+	const struct ldb_request *request,
+	const struct ldb_reply *reply)
+{
+	struct ldb_context *ldb = NULL;
+	const char *remote_host = NULL;
+	const struct dom_sid *sid = NULL;
+	struct dom_sid_buf user_sid;
+	const char *timestamp = NULL;
+	char *log_entry = NULL;
+	const char *action = NULL;
+	const char *dn = NULL;
+	TALLOC_CTX *ctx = talloc_new(NULL);
+
+	ldb = ldb_module_get_ctx(module);
+	remote_host = dsdb_audit_get_remote_host(ldb, ctx);
+	sid = dsdb_audit_get_user_sid(module);
+	timestamp = audit_get_timestamp(ctx);
+	action = dsdb_audit_get_operation_name(request);
+	dn = dsdb_audit_get_primary_dn(request);
+
+	log_entry = talloc_asprintf(
+		mem_ctx,
+		"[%s] at [%s] status [%s] "
+		"remote host [%s] SID [%s] DN [%s]",
+		action,
+		timestamp,
+		ldb_strerror(reply->error),
+		remote_host,
+		dom_sid_str_buf(sid, &user_sid),
+		dn ? dn : "(null)");
+	TALLOC_FREE(ctx);
+	return log_entry;
+}
