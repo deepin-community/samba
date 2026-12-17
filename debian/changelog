@@ -3,6 +3,16 @@ samba (2:4.22.8+dfsg-0+deb13u2deepin11) unstable; urgency=medium
   * fix(cve): CVE-2026-15779 (medium) - pam_winbind: only chown the home
     directory if it was created   Upstream: https://github.com/samba-
     team/samba/commit/79caa6ef08b9b333e17bb0762e95e18e250db463
+  * fix(cve): CVE-2026-125632 (unknown) - s3:rpc_server: Fix a heap
+    over-read in _svcctl_QueryServiceStatusEx   Upstream:
+    https://github.com/samba-
+    team/samba/commit/4cf45438e5b6f0ed12dc6af5730a05641c1b2c62,https://g
+    ithub.com/samba-
+    team/samba/commit/b75b697a0498b45ace6fa009cbb6b5bc43b59222,https://g
+    ithub.com/samba-
+    team/samba/commit/e0457c516d11a0324bbe299a08d13431b4b1a62d,https://g
+    ithub.com/samba-
+    team/samba/commit/50a45efb6415c134b47ba820d1b2718e01f5896c
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 25 Nov 2026 09:02:55 +0800
 
