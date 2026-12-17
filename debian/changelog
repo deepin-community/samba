@@ -14,6 +14,10 @@ samba (2:4.22.8+dfsg-0+deb13u2deepin11) unstable; urgency=medium
   * fix(cve): CVE-2026-135115 (unknown) - auth:gensec: Add
     gensec_ncalrpc_peer_address()   Upstream: https://github.com/samba-
     team/samba/commit/2d5d6b2849b5b1c81ab5962a055eec21e281ba5b
+  * fix(cve): CVE-2026-154254 (unknown) - CVE-2026-154254: krb5: Remove
+    RANGE: address type and ADDRPORT printing   Upstream:
+    https://github.com/samba-
+    team/samba/commit/585499ccfb23780ca714bdf6be76308400e2c8de
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 25 Nov 2026 09:02:55 +0800
 
