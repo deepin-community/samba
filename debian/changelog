@@ -3,6 +3,15 @@ samba (2:4.22.8+dfsg-0+deb13u2deepin11) unstable; urgency=medium
   * fix(cve): CVE-2026-15779 (medium) - pam_winbind: only chown the home
     directory if it was created   Upstream: https://github.com/samba-
     team/samba/commit/79caa6ef08b9b333e17bb0762e95e18e250db463
+  * fix(cve): CVE-2026-135113 (unknown) - s3:lib: Reject packets larger
+    than TSTREAM_HARD_MAX_PDU_SIZE in tstream_read_packet_done()
+    Upstream: https://github.com/samba-
+    team/samba/commit/3e3065ff6b2,https://github.com/samba-
+    team/samba/commit/8f211967094,https://github.com/samba-
+    team/samba/commit/91bbf63ad3c,https://github.com/samba-
+    team/samba/commit/1cfc295a144,https://github.com/samba-
+    team/samba/commit/6256738b980,https://github.com/samba-
+    team/samba/commit/8294158d562
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 25 Nov 2026 09:02:55 +0800
 
