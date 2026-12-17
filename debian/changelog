@@ -13,6 +13,9 @@ samba (2:4.22.8+dfsg-0+deb13u2deepin11) unstable; urgency=medium
     team/samba/commit/e0457c516d11a0324bbe299a08d13431b4b1a62d,https://g
     ithub.com/samba-
     team/samba/commit/50a45efb6415c134b47ba820d1b2718e01f5896c
+  * fix(cve): CVE-2026-142146 (unknown) - s4:dsdb:resolve_oids: keep a
+    reference to the search tree   Upstream: https://github.com/samba-
+    team/samba/commit/411d0ca29261b73c8bc5d2b6fff8c787e978542b
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 25 Nov 2026 09:02:55 +0800
 
