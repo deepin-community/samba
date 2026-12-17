@@ -77,6 +77,15 @@ samba (2:4.22.8+dfsg-0+deb13u2deepin12) unstable; urgency=medium
     hexadecimal to decimal integers   Upstream:
     https://github.com/samba-
     team/samba/commit/2bad54500eca803df4adfd668bfe90eb7388b8dc
+  * fix(cve): CVE-2026-135113 (unknown) - s3:lib: Reject packets larger
+    than TSTREAM_HARD_MAX_PDU_SIZE in tstream_read_packet_done()
+    Upstream: https://github.com/samba-
+    team/samba/commit/3e3065ff6b2,https://github.com/samba-
+    team/samba/commit/8f211967094,https://github.com/samba-
+    team/samba/commit/91bbf63ad3c,https://github.com/samba-
+    team/samba/commit/1cfc295a144,https://github.com/samba-
+    team/samba/commit/6256738b980,https://github.com/samba-
+    team/samba/commit/8294158d562
  -- deepin-ci-robot <packages@deepin.org>  Tue, 01 Dec 2026 20:12:00 +0800
 
 samba (2:4.22.8+dfsg-0+deb13u2deepin11) unstable; urgency=medium
