@@ -35,8 +35,10 @@ libtalloc.so.2 #PACKAGE# #MINVER#
  TALLOC_2.4.1@TALLOC_2.4.1 2.4.1
  TALLOC_2.4.2@TALLOC_2.4.2 2:2.4.2
  TALLOC_2.4.3@TALLOC_2.4.3 2:2.4.3
+ TALLOC_2.6.0@TALLOC_2.6.0 2:2.6.0
  _talloc@TALLOC_2.0.2 2.0.4~git20101213
  _talloc_array@TALLOC_2.0.2 2.0.4~git20101213
+ _talloc_array_size_t@TALLOC_2.6.0 2:2.6.0
  _talloc_free@TALLOC_2.0.2 2.0.4~git20101213
  _talloc_get_type_abort@TALLOC_2.0.2 2.0.4~git20101213
  _talloc_memdup@TALLOC_2.0.2 2.0.4~git20101213
@@ -44,11 +46,13 @@ libtalloc.so.2 #PACKAGE# #MINVER#
  _talloc_pooled_object@TALLOC_2.1.0 2.1.0
  _talloc_realloc@TALLOC_2.0.2 2.0.4~git20101213
  _talloc_realloc_array@TALLOC_2.0.2 2.0.4~git20101213
+ _talloc_realloc_array_size_t@TALLOC_2.6.0 2:2.6.0
  _talloc_reference_loc@TALLOC_2.0.2 2.0.4~git20101213
  _talloc_set_destructor@TALLOC_2.0.2 2.0.4~git20101213
  _talloc_steal_loc@TALLOC_2.0.2 2.0.4~git20101213
  _talloc_zero@TALLOC_2.0.2 2.0.4~git20101213
  _talloc_zero_array@TALLOC_2.0.2 2.0.4~git20101213
+ _talloc_zero_array_size_t@TALLOC_2.6.0 2:2.6.0
  talloc_asprintf@TALLOC_2.0.2 2.0.4~git20101213
  talloc_asprintf_addbuf@TALLOC_2.3.5 2.4.0
  talloc_asprintf_append@TALLOC_2.0.2 2.0.4~git20101213
