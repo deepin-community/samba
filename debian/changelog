@@ -22,6 +22,9 @@ samba (2:4.22.8+dfsg-0+deb13u2deepin11) unstable; urgency=medium
     for multiple replace elements in dsdb_get_expected_new_values()
     Upstream: https://github.com/samba-
     team/samba/commit/bf74d862096cd39dfd16701beeae97d9b179b75b
+  * fix(cve): CVE-2026-142149 (unknown) - CVE-2026-142149: Fix double-
+    free of LDAP filter elements   Upstream: https://github.com/samba-
+    team/samba/commit/a692ae1b1b4a750830404be4751b96efba7b3edd
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 25 Nov 2026 09:02:55 +0800
 
