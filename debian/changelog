@@ -25,6 +25,10 @@ samba (2:4.22.8+dfsg-0+deb13u2deepin11) unstable; urgency=medium
   * fix(cve): CVE-2026-142149 (unknown) - CVE-2026-142149: Fix double-
     free of LDAP filter elements   Upstream: https://github.com/samba-
     team/samba/commit/a692ae1b1b4a750830404be4751b96efba7b3edd
+  * fix(cve): CVE-2026-154252 (unknown) - kdc: bind legacy PKINIT
+    authenticator to requested server   Upstream:
+    https://github.com/samba-
+    team/samba/commit/585499ccfb23780ca714bdf6be76308400e2c8de
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 25 Nov 2026 09:02:55 +0800
 
