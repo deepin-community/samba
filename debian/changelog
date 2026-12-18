@@ -29,6 +29,9 @@ samba (2:4.22.8+dfsg-0+deb13u2deepin11) unstable; urgency=medium
     authenticator to requested server   Upstream:
     https://github.com/samba-
     team/samba/commit/585499ccfb23780ca714bdf6be76308400e2c8de
+  * fix(cve): CVE-2026-154253 (unknown) - third_party:heimdal: Import
+    lorikeet-heimdal-202612151730   Upstream: https://github.com/samba-
+    team/samba/commit/585499ccfb23780ca714bdf6be76308400e2c8de
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 25 Nov 2026 09:02:55 +0800
 
