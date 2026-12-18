@@ -67,9 +67,6 @@ samba (2:4.22.8+dfsg-0+deb13u2deepin12) unstable; urgency=medium
   * fix(cve): CVE-2026-151236 (unknown) - talloc: Take a size_t count in
     the array functions   Upstream: https://github.com/samba-
     team/samba/commit/f4beb74d4a41d03a9c3782d1c6a5fdc224915a87
-  * fix(cve): CVE-2026-151236 (unknown) - talloc: Take a size_t count in
-    the array functions   Upstream: https://github.com/samba-
-    team/samba/commit/f4beb74d4a41d03a9c3782d1c6a5fdc224915a87
   * fix(cve): CVE-2026-120375 (unknown) - Support setting a max_pdu_size
     in tstream   Upstream: https://github.com/samba-
     team/samba/commit/8294158d562b8c7a5c320735887bcf2a6c362814
@@ -99,13 +96,6 @@ samba (2:4.22.8+dfsg-0+deb13u2deepin12) unstable; urgency=medium
   * fix(cve): CVE-2026-142146 (unknown) - s4:dsdb:resolve_oids: keep a
     reference to the search tree   Upstream: https://github.com/samba-
     team/samba/commit/411d0ca29261b73c8bc5d2b6fff8c787e978542b
- -- deepin-ci-robot <packages@deepin.org>  Tue, 01 Dec 2026 20:12:00 +0800
-
-samba (2:4.22.8+dfsg-0+deb13u2deepin11) unstable; urgency=medium
-
-  * fix(cve): CVE-2026-15779 (medium) - pam_winbind: only chown the home
-    directory if it was created   Upstream: https://github.com/samba-
-    team/samba/commit/79caa6ef08b9b333e17bb0762e95e18e250db463
   * fix(cve): CVE-2026-142145 (unknown) - s4:dsdb:extended_dn_in: report
     duplicate base DN matches at the end of the search   Upstream:
     https://github.com/samba-
@@ -135,6 +125,14 @@ samba (2:4.22.8+dfsg-0+deb13u2deepin11) unstable; urgency=medium
   * fix(cve): CVE-2026-154253 (unknown) - third_party:heimdal: Import
     lorikeet-heimdal-202612151730   Upstream: https://github.com/samba-
     team/samba/commit/585499ccfb23780ca714bdf6be76308400e2c8de
+
+ -- deepin-ci-robot <packages@deepin.org>  Tue, 01 Dec 2026 20:12:00 +0800
+
+samba (2:4.22.8+dfsg-0+deb13u2deepin11) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-15779 (medium) - pam_winbind: only chown the home
+    directory if it was created   Upstream: https://github.com/samba-
+    team/samba/commit/79caa6ef08b9b333e17bb0762e95e18e250db463
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 25 Nov 2026 09:02:55 +0800
 
