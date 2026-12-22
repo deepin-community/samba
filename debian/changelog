@@ -128,6 +128,10 @@ samba (2:4.22.8+dfsg-0+deb13u2deepin12) unstable; urgency=medium
   * fix(cve): CVE-2026-125628 (high) - s4:ldap_server: fix
     ExtendedRequest tag in pre-bind check   Upstream:
     https://gitlab.com/samba-team/samba/-/merge_requests/4819
+  * fix(cve): CVE-2026-125627 (medium) - s4:dsdb:vlv_pagination: Handle
+    a missing sort attribute in vlv_value_compare()   Upstream:
+    https://github.com/samba-
+    team/samba/commit/55192b0426b0f637e0875e57554db74364491957
 
  -- deepin-ci-robot <packages@deepin.org>  Tue, 01 Dec 2026 20:12:00 +0800
 
