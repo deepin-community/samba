@@ -132,6 +132,10 @@ samba (2:4.22.8+dfsg-0+deb13u2deepin12) unstable; urgency=medium
     a missing sort attribute in vlv_value_compare()   Upstream:
     https://github.com/samba-
     team/samba/commit/55192b0426b0f637e0875e57554db74364491957
+  * fix(cve): CVE-2026-135111 (medium) - CVE-2026-135111: s3:smbd: Don't
+    record a child with pid -1 when fork() fails   Upstream:
+    https://github.com/samba-
+    team/samba/commit/bec3630c643f581a10132e61400d960d17eb960e
 
  -- deepin-ci-robot <packages@deepin.org>  Tue, 01 Dec 2026 20:12:00 +0800
 
